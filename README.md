@@ -84,7 +84,7 @@ Các CSV gốc và đã xử lý được tạo khi chạy và nằm trong `.git
 
 ## Thuyết trình
 
-[Slide trình bày](slides.pdf) theo nhịp 15 phút. Hỏi đáp khoảng 10 phút. **Phần Q2 trong slide chưa được cập nhật theo câu hỏi ngày thường/cuối tuần mới.**
+[Slide trình bày](slides.pdf) theo nhịp 15 phút. Hỏi đáp khoảng 10 phút.
 
 | Slide | Người trình bày | Thời lượng |
 |---|---|---:|

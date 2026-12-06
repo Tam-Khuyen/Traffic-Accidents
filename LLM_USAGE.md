@@ -41,3 +41,9 @@
 - **Request:** Replace the autumn clock-change Q2 with a shorter weekday/weekend injury-share comparison, including within-time-band comparisons and confidence intervals.
 - **Assistance used:** Codex replaced Q2, retained the Q1 analysis sources, documented the existing derived variables, added two labelled plots and Newcombe intervals for overall and within-band differences, executed the notebook, and drafted the new results and limitations. Updated the README question and findings; the slide deck and earlier study PDFs still describe the previous Q2. The pre-change notebook was backed up outside the repository.
 - **Student review:** Pending. The owner should verify the outputs and be able to explain the denominators, time-band comparisons, confidence intervals and limitations in their own words.
+
+## 2026-12-06 - Codex (Q1-Q2 slide update)
+
+- **Request:** Update only the Q1-Q2 content in the existing English `slides.pdf`, preserving the other members' sections.
+- **Assistance used:** Verified the Q1 slide against the notebook; replaced the old Q2 DST slide with weekday/weekend injury shares and within-hour differences. Updated only the related summary sentence and removed the obsolete NIST source. The original deck was backed up outside the repository.
+- **Student review:** Pending. Hưng should review the Q2 comparisons, denominators and confidence intervals before presenting.
