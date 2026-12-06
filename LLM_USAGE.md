@@ -29,3 +29,15 @@
 - **Request:** Complete the project README and prepare the fifteen-minute presentation PDF.
 - **Assistance used:** Codex documented the notebook workflow, checked public references, and summarized the saved Q1-Q6 results in the README and slide deck. The slide charts use values from notebook outputs.
 - **Student review:** Pending. Presenters should check the figures and explain their own analysis in their own words.
+
+## 2026-12-03 - Codex (Q1-Q2 simplification)
+
+- **Request:** Review and shorten `02_analysis_q1_q2.ipynb` for easier individual Q&A while retaining the project requirements.
+- **Assistance used:** Codex condensed repeated Markdown and tables, retained two plots per question, Wilson confidence intervals, the Q1 alternative-start-date check, and the Q2 calendar join, difference interval and alternative-hours check. Removed the Q1 YoY/monthly injury plots, pairwise z-tests/Holm, raw-duplicate and separate-COVID-year checks, and the Q2 Wilcoxon/z-tests. The original notebook was backed up outside the repository before editing.
+- **Student review:** Pending. The owner should review the shorter code and interpretation and explain the retained calculations and assumptions in their own words.
+
+## 2026-12-06 - Codex (replace Q2)
+
+- **Request:** Replace the autumn clock-change Q2 with a shorter weekday/weekend injury-share comparison, including within-time-band comparisons and confidence intervals.
+- **Assistance used:** Codex replaced Q2, retained the Q1 analysis sources, documented the existing derived variables, added two labelled plots and Newcombe intervals for overall and within-band differences, executed the notebook, and drafted the new results and limitations. Updated the README question and findings; the slide deck and earlier study PDFs still describe the previous Q2. The pre-change notebook was backed up outside the repository.
+- **Student review:** Pending. The owner should verify the outputs and be able to explain the denominators, time-band comparisons, confidence intervals and limitations in their own words.

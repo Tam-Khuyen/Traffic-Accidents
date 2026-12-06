@@ -16,7 +16,7 @@ Nhóm khảo sát dữ liệu tai nạn ghi nhận ở Chicago và phân tích s
 
 - **Nguồn chính** — [Traffic Accidents trên Kaggle](https://www.kaggle.com/datasets/oktayrdeki/traffic-accidents), Oktay Ördekçi, bản 1 ngày 20/01/2025. File gốc có **209.306 bản ghi × 24 cột**, từ **03/03/2013 đến 18/01/2025**. Mỗi dòng mô tả một vụ được ghi nhận. [City of Chicago Traffic Crashes](https://data.cityofchicago.org/Transportation/Traffic-Crashes-Crashes/85ca-t3if/about_data) cung cấp bối cảnh về biên bản E-Crash của Chicago Police Department. Bản Kaggle chưa mô tả đầy đủ cách chọn bản ghi từ dữ liệu gốc.
 - **Giấy phép bản Kaggle** — Metadata ghi `Other (specified in description)`. Mô tả chưa nêu điều khoản cụ thể, nên quyền sử dụng cho mục đích giáo dục và quyền phân phối lại bản CSV chưa được xác nhận từ thông tin công bố. Nhóm ghi nguồn cho người đăng và City of Chicago. Tham khảo [điều khoản dữ liệu của City of Chicago](https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html) cho nguồn chính thức.
-- **Q2** — Bảng ngày kết thúc giờ mùa hè (DST) được tạo theo [quy tắc của NIST](https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst) và ghép theo năm.
+- **Q2** — Dùng CSV processed để so sánh tỷ lệ vụ có thương tích giữa ngày thường/cuối tuần, chung và trong bốn khung giờ; không cần nguồn ngoài.
 - **Q3** — [NOAA NCEI GHCN-Daily v3](https://doi.org/10.7289/V5D21VHZ), trạm [Chicago O’Hare USW00094846](https://www.ncei.noaa.gov/cdo-web/datasets/GHCND/stations/GHCND%3AUSW00094846/detail). [Bản trích 2.557 ngày](data/reference/ohare_ghcn_daily_2018_2024.csv) giữ lượng giáng thủy, tuyết và các cờ đo lường để ghép theo ngày. Trích dẫn theo [metadata của NOAA](https://www.ncei.noaa.gov/metadata/geoportal/rest/metadata/item/gov.noaa.ncdc%3AC00861/html).
 
 [Notebook 01](notebooks/01_collection_exploration.ipynb) giữ riêng các nhãn như `UNKNOWN`, bỏ 31 dòng trùng hoàn toàn và xuất **209.275 dòng × 29 cột**. Có **181.051 bản ghi** trong giai đoạn 2018–2024. Xem thêm [tài liệu dữ liệu](data/README.md).
@@ -25,8 +25,8 @@ Nhóm khảo sát dữ liệu tai nạn ghi nhận ở Chicago và phân tích s
 
 | Câu | Câu hỏi phân tích | Notebook |
 |---|---|---|
-| Q1 | Số vụ mỗi tháng và tỷ lệ có thương tích thay đổi thế nào giữa 2018–2019, 2020–2021 và 2022–2024? Kết quả có vững khi đổi mốc thời gian hoặc giữ dòng trùng? | [Q1–Q2](notebooks/02_analysis_q1_q2.ipynb) |
-| Q2 | Trong khung 16:00–18:59, số vụ trong bóng tối và tỷ lệ có thương tích thay đổi thế nào giữa 14 ngày trước và sau khi kết thúc DST? | [Q1–Q2](notebooks/02_analysis_q1_q2.ipynb) |
+| Q1 | Số vụ mỗi tháng và tỷ lệ có thương tích thay đổi thế nào giữa 2018–2019, 2020–2021 và 2022–2024? Kết quả có vững khi đổi mốc thời gian? | [Q1–Q2](notebooks/02_analysis_q1_q2.ipynb) |
+| Q2 | Trong 2018–2024, tỷ lệ vụ có thương tích khác nhau thế nào giữa ngày thường và cuối tuần? Sự khác biệt có còn khi so sánh trong cùng khung giờ không? | [Q1–Q2](notebooks/02_analysis_q1_q2.ipynb) |
 | Q3 | Mưa và tuyết gắn với tỷ lệ thương tích thế nào trong các nhóm mặt đường và ánh sáng tương đương? Nhãn trong biên bản khớp với số đo O’Hare đến mức nào? | [Q3](notebooks/02_analysis_q3.ipynb) |
 | Q4 | Giờ, thứ và tháng có đủ để dự đoán vụ có thương tích trong một kịch bản giả định lúc nhận tin? | [Q4 — Machine Learning](notebooks/03_ml_question.ipynb) |
 | Q5 | Nhóm nguyên nhân chính nào có tỷ lệ thương tích nặng (tử vong hoặc mất khả năng hoạt động) cao bất thường? Thứ hạng có giữ nguyên sau khi chuẩn hóa theo loại va chạm và khi đổi giai đoạn hoặc định nghĩa kết quả? | [Q5–Q6](notebooks/02_analysis_q5_q6.ipynb) |
@@ -35,13 +35,13 @@ Nhóm khảo sát dữ liệu tai nạn ghi nhận ở Chicago và phân tích s
 ## Công trình công khai liên quan
 
 - [Elisehk — Prediction of Traffic Accident](https://github.com/Elisehk/Machine-Learning---Prediction-of-Traffic-Accident/blob/main/Machine%20Learning%20-%20Prediction%20of%20Traffic%20Accident.ipynb) dùng cùng nguồn Kaggle để thực hành mô hình dự đoán. Q4 của nhóm giới hạn thông tin đầu vào ở lịch và giờ, chia tập theo thời gian, và đánh giá số cảnh báo tại ngưỡng chọn trước trên tập validation.
-- [mariam2004 — Traffic Crash Analysis](https://github.com/mariam2004/traffic-crash-analysis) dùng cùng snapshot cho quy trình SQL và dashboard, có tổng hợp xu hướng tháng, nguyên nhân và mức độ thương tích. Nhóm bổ sung so sánh ghép cặp quanh ngày đổi giờ (Q2), ghép quan trắc NOAA (Q3) và so sánh thiết bị trên cùng phân bố loại va chạm và ánh sáng (Q6).
+- [mariam2004 — Traffic Crash Analysis](https://github.com/mariam2004/traffic-crash-analysis) dùng cùng snapshot cho quy trình SQL và dashboard, có tổng hợp xu hướng tháng, nguyên nhân và mức độ thương tích. Nhóm bổ sung so sánh tỷ lệ thương tích ngày thường/cuối tuần trong cùng khung giờ (Q2), ghép quan trắc NOAA (Q3) và so sánh thiết bị trên cùng phân bố loại va chạm và ánh sáng (Q6).
 - [Danh sách notebook cộng đồng trên Kaggle](https://www.kaggle.com/datasets/oktayrdeki/traffic-accidents/code).
 
 ## Kết quả chính
 
 1. **Q1 — Số vụ ghi nhận và tỷ lệ thương tích biến động khác nhau.** Bình quân từ 2.308 xuống 2.019 vụ/tháng giai đoạn 2020–2021, rồi lên 2.144 vụ/tháng giai đoạn 2022–2024. Tỷ lệ có thương tích tăng từ 25,50% lên 28,19% giữa giai đoạn đầu và cuối.
-2. **Q2 — Phát hiện bất ngờ nhất.** Số vụ trong bóng tối tăng từ 451 lên 1.036 sau đổi giờ, cao hơn ở cả bảy năm. Số vụ giờ cao điểm tính trên mọi điều kiện ánh sáng chỉ tăng từ 1.517 lên 1.631. Chênh lệch tỷ lệ có thương tích là −2,17 điểm phần trăm (KTC 95% −7,19 đến +2,64).
+2. **Q2 — Phát hiện bất ngờ nhất: chênh lệch chung không đồng đều theo giờ.** Ngày thường có 26,63% vụ có thương tích, cuối tuần có 28,34%; chênh lệch +1,70 điểm phần trăm (KTC 95% +1,24 đến +2,17). Trong cùng khung giờ, chênh lệch buổi sáng là +2,73 điểm phần trăm (KTC +1,70 đến +3,78); các khoảng chênh lệch ban đêm, buổi chiều và buổi tối đều chứa 0. Các so sánh mang tính thăm dò, không đo nguy cơ trên mỗi chuyến đi.
 3. **Q3 — Kết quả về mưa nhạy với trọng số.** Ghép đủ 181.051 bản ghi theo ngày. Chênh lệch tỷ lệ có thương tích giữa mưa và quang đãng là +1,38 điểm phần trăm khi ưu tiên các nhóm có dữ liệu ở cả hai điều kiện. Ước lượng đổi thành −3,94 điểm phần trăm với trọng số theo tổng số bản ghi của mỗi nhóm.
 4. **Q4 — Mô hình theo giờ và lịch cải thiện ít so với baseline.** Logistic Regression đạt AP 0,322 so với 0,286 của baseline trên tập kiểm tra 2023–2024. Ở ngưỡng chọn từ validation, mô hình phát hiện 86,94% ca có thương tích và gắn cờ gần 85 trên 100 vụ, chưa đủ cơ sở cho ứng dụng điều phối.
 5. **Q5 — Tài xế bị suy giảm năng lực, lái ẩu và tốc độ dẫn đầu về mức độ nặng.** Sau khi chuẩn hóa theo loại va chạm, tỷ lệ thương tích nặng là 12,64% với nhóm tài xế bị suy giảm năng lực (rượu bia, chất kích thích, thể chất), 6,34% với lái ẩu/ngược chiều và 5,47% với tốc độ, so với 1,90% của lỗi thao tác thông thường. Thứ hạng giữ nguyên khi dùng toàn bộ giai đoạn 2013–2025 (Spearman ρ = 1,00). "Không nhường đường" giảm từ 4,49% xuống 3,45% vì 12,3% các vụ này có người đi bộ hoặc xe đạp.
@@ -84,7 +84,7 @@ Các CSV gốc và đã xử lý được tạo khi chạy và nằm trong `.git
 
 ## Thuyết trình
 
-[Slide trình bày](slides.pdf) theo nhịp 15 phút. Hỏi đáp khoảng 10 phút.
+[Slide trình bày](slides.pdf) theo nhịp 15 phút. Hỏi đáp khoảng 10 phút. **Phần Q2 trong slide chưa được cập nhật theo câu hỏi ngày thường/cuối tuần mới.**
 
 | Slide | Người trình bày | Thời lượng |
 |---|---|---:|
