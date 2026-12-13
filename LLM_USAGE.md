@@ -1,49 +1,55 @@
-# LLM Usage Log
+# Nhật ký sử dụng LLM
 
 ## 2026-11-06 - Codex
 
-- **Request:** Review and complete `01_collection_exploration.ipynb` against the final-project requirements, including data provenance and licensing, numerical and categorical exploration, missing/placeholder analysis, relationships, visualizations, preprocessing checks, and a complete review draft of the exploration summary.
-- **How the response was used:** Codex added executable exploration cells, labelled plots, reproducibility assertions, a cautious source-and-license statement, and an explicitly marked LLM-assisted review draft. The team member must rerun the notebook, verify every output and source claim, revise the interpretation to reflect their own understanding, and be able to explain every line before submission.
-- **Student changes/review:** To be completed by the student after reviewing the executed notebook.
+- **Yêu cầu:** Rà soát và hoàn thiện `01_collection_exploration.ipynb` theo yêu cầu của đồ án, gồm nguồn gốc và giấy phép dữ liệu, khảo sát biến số và biến phân loại, phân tích giá trị thiếu và nhãn giữ chỗ, quan hệ giữa các biến, biểu đồ, kiểm tra tiền xử lý, và một bản nháp đầy đủ của phần tóm tắt khảo sát.
+- **Cách sử dụng câu trả lời:** Codex thêm các ô code khảo sát chạy được, biểu đồ có nhãn, các lệnh kiểm tra tính tái lập, một đoạn mô tả nguồn và giấy phép thận trọng, và một bản nháp rà soát có ghi rõ là có hỗ trợ của LLM. Thành viên phụ trách phải chạy lại notebook, kiểm tra mọi output và mọi thông tin về nguồn, sửa phần diễn giải theo hiểu biết của mình, và giải thích được từng dòng trước khi nộp.
+- **Sinh viên chỉnh sửa/rà soát:** Sinh viên sẽ hoàn thành sau khi rà soát notebook đã chạy.
 
 ## 2026-11-20 - Codex
 
-- **Request:** Finish notebook 01 after the review and verify that it runs from a fresh repository copy.
-- **Assistance used:** Codex implemented raw-data extraction and the validated CSV export, added checks for how placeholders vary by injury status and how lighting varies by time period, clarified dataset provenance and licensing, and drafted the updated exploratory findings and explanatory Markdown.
-- **Student review:** Pending. The findings and code above include AI contributions.
+- **Yêu cầu:** Hoàn thiện notebook 01 sau khi rà soát và kiểm tra rằng notebook chạy được từ một bản sao mới của repository.
+- **Hỗ trợ của AI:** Codex viết phần giải nén dữ liệu gốc và xuất file CSV đã kiểm tra, thêm phần kiểm tra tỷ lệ nhãn giữ chỗ theo tình trạng thương tích và điều kiện ánh sáng theo khung giờ, làm rõ nguồn gốc và giấy phép dữ liệu, và soạn các phát hiện khảo sát cùng phần Markdown giải thích.
+- **Sinh viên rà soát:** Đang chờ. Các phát hiện và code ở trên có đóng góp của AI.
 
-## 2026-11-20 - Codex (Q1 and Q2)
+## 2026-11-20 - Codex (Q1 và Q2)
 
-- **Request:** Complete the Q1 and Q2 analysis of the shared Chicago crash snapshot.
-- **Assistance used:** Codex extended the analysis notebook, checked the DST rule against NIST, implemented the added comparisons and robustness checks, verified the executed results, and drafted the interpretation for review.
-- **Student review:** Pending. The Q1 and Q2 analysis and interpretation include AI contributions.
+- **Yêu cầu:** Hoàn thành phân tích Q1 và Q2 trên bộ dữ liệu tai nạn Chicago dùng chung.
+- **Hỗ trợ của AI:** Codex mở rộng notebook phân tích, đối chiếu quy tắc đổi giờ (DST) với NIST, viết thêm các phép so sánh và kiểm tra độ vững, kiểm tra kết quả sau khi chạy, và soạn phần diễn giải để rà soát.
+- **Sinh viên rà soát:** Đang chờ. Phân tích và diễn giải Q1, Q2 có đóng góp của AI.
 
-## 2026-11-20 - Codex (Q3-Q6)
+## 2026-11-20 - Codex (Q3–Q6)
 
-- **Request:** Prepare the Q3-Q6 notebook drafts from the team's question assignments and verify them against the processed crash snapshot.
-- **Assistance used:** Codex obtained the NOAA station subset, wrote and executed the Q3-Q6 analysis code, generated plots, and drafted results and limitations. The Q4 draft used time-only inputs and a chronological holdout.
-- **Student review:** Pending. This draft records AI contributions and does not claim that the question owners authored or reviewed them.
+- **Yêu cầu:** Chuẩn bị bản nháp notebook Q3–Q6 theo phân công câu hỏi của nhóm và kiểm tra với dữ liệu tai nạn đã xử lý.
+- **Hỗ trợ của AI:** Codex lấy tập con dữ liệu trạm NOAA, viết và chạy code phân tích Q3–Q6, tạo biểu đồ, và soạn phần kết quả và hạn chế. Bản nháp Q4 dùng đầu vào chỉ gồm thông tin thời gian và chia tập theo thứ tự thời gian.
+- **Sinh viên rà soát:** Đang chờ. Bản nháp này ghi nhận đóng góp của AI và không khẳng định rằng người phụ trách câu hỏi đã viết hay đã rà soát.
 
-## 2026-11-20 - Codex (README and presentation)
+## 2026-11-20 - Codex (README và bài thuyết trình)
 
-- **Request:** Complete the project README and prepare the fifteen-minute presentation PDF.
-- **Assistance used:** Codex documented the notebook workflow, checked public references, and summarized the saved Q1-Q6 results in the README and slide deck. The slide charts use values from notebook outputs.
-- **Student review:** Pending. Presenters should check the figures and explain their own analysis in their own words.
+- **Yêu cầu:** Hoàn thiện README của đồ án và chuẩn bị file PDF cho bài thuyết trình 15 phút.
+- **Hỗ trợ của AI:** Codex mô tả quy trình chạy các notebook, kiểm tra các tài liệu tham khảo công khai, và tóm tắt kết quả Q1–Q6 đã lưu vào README và bộ slide. Biểu đồ trong slide dùng số liệu từ output của notebook.
+- **Sinh viên rà soát:** Đang chờ. Người trình bày cần kiểm tra các con số và giải thích phần phân tích của mình bằng lời của mình.
 
-## 2026-12-03 - Codex (Q1-Q2 simplification)
+## 2026-12-03 - Codex (rút gọn Q1–Q2)
 
-- **Request:** Review and shorten `02_analysis_q1_q2.ipynb` for easier individual Q&A while retaining the project requirements.
-- **Assistance used:** Codex condensed repeated Markdown and tables, retained two plots per question, Wilson confidence intervals, the Q1 alternative-start-date check, and the Q2 calendar join, difference interval and alternative-hours check. Removed the Q1 YoY/monthly injury plots, pairwise z-tests/Holm, raw-duplicate and separate-COVID-year checks, and the Q2 Wilcoxon/z-tests. The original notebook was backed up outside the repository before editing.
-- **Student review:** Pending. The owner should review the shorter code and interpretation and explain the retained calculations and assumptions in their own words.
+- **Yêu cầu:** Rà soát và rút gọn `02_analysis_q1_q2.ipynb` để dễ trả lời vấn đáp cá nhân mà vẫn giữ đủ yêu cầu của đồ án.
+- **Hỗ trợ của AI:** Codex rút gọn phần Markdown và bảng bị lặp; giữ hai biểu đồ cho mỗi câu, khoảng tin cậy Wilson, kiểm tra đổi ngày bắt đầu của Q1, và phép ghép lịch, khoảng tin cậy của hiệu và kiểm tra đổi khung giờ của Q2. Đã bỏ các biểu đồ so với cùng kỳ năm trước và tỷ lệ thương tích theo tháng của Q1, các kiểm định z từng cặp với hiệu chỉnh Holm, kiểm tra giữ dòng trùng và kiểm tra tách riêng từng năm COVID, cùng các kiểm định Wilcoxon và z của Q2. Notebook gốc đã được sao lưu bên ngoài repository trước khi sửa.
+- **Sinh viên rà soát:** Đang chờ. Người phụ trách cần rà soát code và phần diễn giải đã rút gọn, và giải thích được các phép tính và giả định còn giữ lại bằng lời của mình.
 
-## 2026-12-06 - Codex (replace Q2)
+## 2026-12-06 - Codex (thay Q2)
 
-- **Request:** Replace the autumn clock-change Q2 with a shorter weekday/weekend injury-share comparison, including within-time-band comparisons and confidence intervals.
-- **Assistance used:** Codex replaced Q2, retained the Q1 analysis sources, documented the existing derived variables, added two labelled plots and Newcombe intervals for overall and within-band differences, executed the notebook, and drafted the new results and limitations. Updated the README question and findings; the slide deck and earlier study PDFs still describe the previous Q2. The pre-change notebook was backed up outside the repository.
-- **Student review:** Pending. The owner should verify the outputs and be able to explain the denominators, time-band comparisons, confidence intervals and limitations in their own words.
+- **Yêu cầu:** Thay Q2 về đổi giờ mùa thu bằng một so sánh ngắn hơn về tỷ lệ có thương tích giữa ngày thường và cuối tuần, gồm so sánh trong cùng khung giờ và khoảng tin cậy.
+- **Hỗ trợ của AI:** Codex thay Q2, giữ nguyên phần nguồn của Q1, mô tả các biến dẫn xuất đã có, thêm hai biểu đồ có nhãn và khoảng tin cậy Newcombe cho hiệu chung và hiệu trong từng khung giờ, chạy notebook, và soạn kết quả và hạn chế mới. Đã cập nhật câu hỏi và kết quả trong README; bộ slide và các file PDF ôn tập trước đó vẫn mô tả Q2 cũ. Notebook trước khi thay đã được sao lưu bên ngoài repository.
+- **Sinh viên rà soát:** Đang chờ. Người phụ trách cần kiểm tra output và giải thích được mẫu số, các phép so sánh theo khung giờ, khoảng tin cậy và hạn chế bằng lời của mình.
 
-## 2026-12-06 - Codex (Q1-Q2 slide update)
+## 2026-12-06 - Codex (cập nhật slide Q1–Q2)
 
-- **Request:** Update only the Q1-Q2 content in the existing English `slides.pdf`, preserving the other members' sections.
-- **Assistance used:** Verified the Q1 slide against the notebook; replaced the old Q2 DST slide with weekday/weekend injury shares and within-hour differences. Updated only the related summary sentence and removed the obsolete NIST source. The original deck was backed up outside the repository.
-- **Student review:** Pending. Hưng should review the Q2 comparisons, denominators and confidence intervals before presenting.
+- **Yêu cầu:** Chỉ cập nhật nội dung Q1–Q2 trong file `slides.pdf` tiếng Anh hiện có, giữ nguyên phần của các thành viên khác.
+- **Hỗ trợ của AI:** Đối chiếu slide Q1 với notebook; thay slide Q2 về đổi giờ bằng tỷ lệ thương tích ngày thường/cuối tuần và hiệu trong từng khung giờ. Chỉ sửa câu tóm tắt liên quan và bỏ nguồn NIST không còn dùng. Bộ slide gốc đã được sao lưu bên ngoài repository.
+- **Sinh viên rà soát:** Đang chờ. Hưng cần rà soát các phép so sánh, mẫu số và khoảng tin cậy của Q2 trước khi trình bày.
+
+## 2026-11 - Claude (Kiệt: phân công, Q5–Q6, slide 8–10)
+
+- **Yêu cầu:** Chia các phần việc còn lại cho các thành viên; hướng dẫn chạy đồ án trên VS Code (WSL) và GitHub Desktop; làm lại Q5–Q6 sau khi xóa bản nháp Codex trước đó; cập nhật dòng Q5–Q6 trong README và slide 8–10; kiểm tra kết quả sau khi merge.
+- **Hỗ trợ của AI:** Claude soạn bảng phân công và các hướng dẫn cài đặt; viết và chạy notebook mới `02_analysis_q5_q6.ipynb` (gom nhóm nguyên nhân và loại va chạm, khoảng tin cậy Wilson, tỷ số nguy cơ, chuẩn hóa trực tiếp, odds ratio Mantel–Haenszel, kiểm tra độ vững) và soạn phần Markdown trả lời; dựng lại slide 8–10 từ kết quả notebook; sửa các lỗi chữ phát hiện khi rà soát; làm tài liệu ôn tập. Bản nháp Q5–Q6 của Codex ghi ở mục phía trên đã được xóa trong PR #2.
+- **Sinh viên rà soát:** <Kiệt tự viết: đã đọc và kiểm tra những gì, đã sửa gì, phần nào giải thích được>
