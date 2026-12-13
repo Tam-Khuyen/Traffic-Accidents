@@ -48,3 +48,15 @@
 - **Yêu cầu:** Rà soát Q3, sửa lại phần trình bày và cập nhật nhật ký LLM.
 - **Hỗ trợ của AI:** Codex đề xuất cách trình bày Q3, biên tập phần mô tả phép ghép và phần diễn giải có sẵn, đồng thời chỉnh biểu đồ để hiện thêm ước lượng dùng trọng số theo tổng số vụ. Giữ nguyên phép tính và dữ liệu phân tích.
 - **Sinh viên rà soát:** Hải đọc lại, tự kiểm tra các thay đổi và ghi cách đã sử dụng hoặc điều chỉnh góp ý.
+
+## 2026-12-13 - Codex (Hải: rà soát Q4 Machine Learning)
+
+- **Yêu cầu:** Hỗ trợ rà soát notebook Q4, đối chiếu với câu hỏi nghiên cứu và bố cục đã thống nhất; xác định những nội dung cần cải thiện về phương pháp, kiểm chứng kết quả và cách trình bày.
+- **Hỗ trợ của AI:** Codex hỗ trợ kiểm tra Markdown, code, bảng và biểu đồ; thực thi lại notebook trong môi trường tạm để đối chiếu kết quả. AI chỉ ra các điểm cần lưu ý về biến đầu vào, biến mục tiêu, cách chia dữ liệu theo thời gian, tiêu chí lựa chọn mô hình và ngưỡng dự đoán. Đồng thời, AI đề xuất bổ sung AP từng fold, confusion matrix và phân tích lỗi theo khung giờ.
+- **Sinh viên rà soát:** Hải tự kiểm tra các góp ý, đánh giá tính phù hợp với câu hỏi nghiên cứu và quyết định những nội dung cần áp dụng. Kết quả rà soát của sinh viên sẽ được cập nhật sau khi hoàn tất.
+
+## 2026-12-13 - Codex (Hải: sửa lại notebook Q4)
+
+- **Yêu cầu:** Hỗ trợ tổ chức lại notebook Q4 theo bố cục đã thống nhất, cải thiện tính mạch lạc và nhất quán với cách trình bày của Q3..
+- **Hỗ trợ của AI:**  Dựa trên bố cục đã thống nhất, Codex hỗ trợ chỉnh sửa cấu trúc notebook, biên tập lời dẫn và triển khai các đoạn code phục vụ kiểm tra dữ liệu, khảo sát trên tập training, đánh giá AP từng fold, confusion matrix và phân tích lỗi theo khung giờ. AI hỗ trợ thực thi lại notebook và đối chiếu kết quả nhằm phát hiện các vấn đề về tính nhất quán.
+- **Sinh viên rà soát:** Hải chịu trách nhiệm kiểm tra các thay đổi, xác minh phương pháp và kết quả, tự diễn giải các phát hiện nghiên cứu và quyết định nội dung cuối cùng. Kết quả rà soát của sinh viên sẽ được cập nhật sau khi hoàn tất.
