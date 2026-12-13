@@ -53,3 +53,9 @@
 - **Yêu cầu:** Chia các phần việc còn lại cho các thành viên; hướng dẫn chạy đồ án trên VS Code (WSL) và GitHub Desktop; làm lại Q5–Q6 sau khi xóa bản nháp Codex trước đó; cập nhật dòng Q5–Q6 trong README và slide 8–10; kiểm tra kết quả sau khi merge.
 - **Hỗ trợ của AI:** Claude soạn bảng phân công và các hướng dẫn cài đặt; viết và chạy notebook mới `02_analysis_q5_q6.ipynb` (gom nhóm nguyên nhân và loại va chạm, khoảng tin cậy Wilson, tỷ số nguy cơ, chuẩn hóa trực tiếp, odds ratio Mantel–Haenszel, kiểm tra độ vững) và soạn phần Markdown trả lời; dựng lại slide 8–10 từ kết quả notebook; sửa các lỗi chữ phát hiện khi rà soát; làm tài liệu ôn tập. Bản nháp Q5–Q6 của Codex ghi ở mục phía trên đã được xóa trong PR #2.
 - **Sinh viên rà soát:** <Kiệt tự viết: đã đọc và kiểm tra những gì, đã sửa gì, phần nào giải thích được>
+
+## 2026-12-13 - Codex (rà soát một phần Q3)
+
+- **Yêu cầu:** Rà soát Q3, sửa một số chỗ để lời dẫn tiếng Anh dễ trình bày và cập nhật nhật ký LLM.
+- **Hỗ trợ của AI:** Codex đề xuất cách đọc kết quả Q3, biên tập phần mô tả phép ghép và phần diễn giải có sẵn, đồng thời chỉnh biểu đồ để hiện thêm ước lượng dùng trọng số theo tổng số vụ. Giữ nguyên phép tính và dữ liệu phân tích.
+- **Sinh viên rà soát:** Chờ Hải đọc lại, tự kiểm tra các thay đổi và ghi cách đã sử dụng hoặc điều chỉnh góp ý.
