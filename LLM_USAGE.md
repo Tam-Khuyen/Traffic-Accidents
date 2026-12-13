@@ -60,3 +60,9 @@
 - **Yêu cầu:** Kiểm tra lại phần sửa đổi Q3, sửa một số chỗ để lời dẫn tiếng Anh dễ trình bày và cập nhật nhật ký LLM. 
 - **Hỗ trợ của AI:** Codex đề xuất phần sửa kết quả Q3, biên tập phần mô tả phép ghép và phần diễn giải có sẵn, đồng thời chỉnh biểu đồ để hiện thêm ước lượng dùng trọng số theo tổng số vụ. Giữ nguyên phép tính và dữ liệu phân tích.
 - **Sinh viên rà soát:** Hải đọc lại, tự kiểm tra các thay đổi và ghi cách đã sử dụng hoặc điều chỉnh góp ý.
+
+## 2026-11 - Claude (Kiệt: phân công, Q5–Q6, slide 8–10)
+
+- **Yêu cầu:** Chia các phần việc còn lại cho các thành viên; hướng dẫn chạy đồ án trên VS Code (WSL) và GitHub Desktop; kiểm tra lại Q5–Q6 sau khi hoàn thành sơ bộ; cập nhật slide 8–10; kiểm tra kết quả sau khi merge.
+- **Hỗ trợ của AI:** Claude soạn bảng phân công và các hướng dẫn cài đặt; gợi ý các vấn đề cần giải quyết (Q1–Q6); dựng lại slide 8–10 từ kết quả notebook; sửa các lỗi chữ phát hiện khi rà soát; đồng thời hỗ trợ kiểm tra lỗi (bug) và các sai phạm khi thực hiện Q5–Q6 cũng như sau khi merge vào nhánh main.
+- **Sinh viên rà soát:** Tôi đã đọc từ Introduction (D2–D6) đến Mục 1–4 (Q5 & Q6) trong notebook Q5–Q6. Tôi tự kiểm tra số dòng lọc (209,306 -->  209,275 --> 181,051 vụ; 3.39% ca nặng), tính đầy đủ khi gom 5 nhóm va chạm và 11 nhóm nguyên nhân, cùng độ khớp giữa bảng code với CSV/biểu đồ (Impaired driver hạng 1: 10.73% thô / 12.64% chuẩn hóa; Speed hạng 4 lên 3). Tôi giải thích được khoảng Wilson, chuẩn hóa trực tiếp và OR = 0,85. Còn cần xem lại công thức Mantel–Haenszel qua các tầng (Q6), rolling window theo giờ và kết quả kiểm tra độ vững D6 ở cuối Q5.
