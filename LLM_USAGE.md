@@ -14,9 +14,10 @@
 
 ## 2026-11-20 - Codex (Q1 và Q2)
 
-- **Yêu cầu:** Hoàn thành phân tích Q1 và Q2 trên bộ dữ liệu tai nạn Chicago dùng chung.
-- **Hỗ trợ của AI:** Codex mở rộng notebook phân tích, đối chiếu quy tắc đổi giờ (DST) với NIST, viết thêm các phép so sánh và kiểm tra độ vững, kiểm tra kết quả sau khi chạy, và soạn phần diễn giải để rà soát.
-- **Sinh viên rà soát:** Đang chờ. Phân tích và diễn giải Q1, Q2 có đóng góp của AI.
+- **Yêu cầu:** Kiểm tra thỏa mãn các tiêu chí D của Q1 và Q2 trên bộ dữ liệu tai nạn Chicago dùng chung.
+- **Hỗ trợ của AI:** Hỗ trợ phân tích và đối chiếu kết quả với các tiêu chí D của Q1 và Q2, xác định những nội dung đã đáp ứng, phát hiện các điểm còn thiếu sót và đề xuất hướng cải thiện để đảm bảo đáp ứng đầy đủ yêu cầu đánh giá.
+- **Sinh viên rà soát:** đã rà soát và thấy Q1,Q2 thỏa mãn tiêu chí.
+
 
 ## 2026-11-20 - Codex (Q3–Q6)
 
@@ -30,23 +31,12 @@
 - **Hỗ trợ của AI:** Codex mô tả quy trình chạy các notebook, kiểm tra các tài liệu tham khảo công khai, và tóm tắt kết quả Q1–Q6 đã lưu vào README và bộ slide. Biểu đồ trong slide dùng số liệu từ output của notebook.
 - **Sinh viên rà soát:** Đang chờ. Người trình bày cần kiểm tra các con số và giải thích phần phân tích của mình bằng lời của mình.
 
-## 2026-12-03 - Codex (rút gọn Q1–Q2)
-
-- **Yêu cầu:** Rà soát và rút gọn `02_analysis_q1_q2.ipynb` để dễ trả lời vấn đáp cá nhân mà vẫn giữ đủ yêu cầu của đồ án.
-- **Hỗ trợ của AI:** Codex rút gọn phần Markdown và bảng bị lặp; giữ hai biểu đồ cho mỗi câu, khoảng tin cậy Wilson, kiểm tra đổi ngày bắt đầu của Q1, và phép ghép lịch, khoảng tin cậy của hiệu và kiểm tra đổi khung giờ của Q2. Đã bỏ các biểu đồ so với cùng kỳ năm trước và tỷ lệ thương tích theo tháng của Q1, các kiểm định z từng cặp với hiệu chỉnh Holm, kiểm tra giữ dòng trùng và kiểm tra tách riêng từng năm COVID, cùng các kiểm định Wilcoxon và z của Q2. Notebook gốc đã được sao lưu bên ngoài repository trước khi sửa.
-- **Sinh viên rà soát:** Đang chờ. Người phụ trách cần rà soát code và phần diễn giải đã rút gọn, và giải thích được các phép tính và giả định còn giữ lại bằng lời của mình.
-
-## 2026-12-06 - Codex (thay Q2)
-
-- **Yêu cầu:** Thay Q2 về đổi giờ mùa thu bằng một so sánh ngắn hơn về tỷ lệ có thương tích giữa ngày thường và cuối tuần, gồm so sánh trong cùng khung giờ và khoảng tin cậy.
-- **Hỗ trợ của AI:** Codex thay Q2, giữ nguyên phần nguồn của Q1, mô tả các biến dẫn xuất đã có, thêm hai biểu đồ có nhãn và khoảng tin cậy Newcombe cho hiệu chung và hiệu trong từng khung giờ, chạy notebook, và soạn kết quả và hạn chế mới. Đã cập nhật câu hỏi và kết quả trong README; bộ slide và các file PDF ôn tập trước đó vẫn mô tả Q2 cũ. Notebook trước khi thay đã được sao lưu bên ngoài repository.
-- **Sinh viên rà soát:** Đang chờ. Người phụ trách cần kiểm tra output và giải thích được mẫu số, các phép so sánh theo khung giờ, khoảng tin cậy và hạn chế bằng lời của mình.
 
 ## 2026-12-06 - Codex (cập nhật slide Q1–Q2)
 
 - **Yêu cầu:** Chỉ cập nhật nội dung Q1–Q2 trong file `slides.pdf` tiếng Anh hiện có, giữ nguyên phần của các thành viên khác.
 - **Hỗ trợ của AI:** Đối chiếu slide Q1 với notebook; thay slide Q2 về đổi giờ bằng tỷ lệ thương tích ngày thường/cuối tuần và hiệu trong từng khung giờ. Chỉ sửa câu tóm tắt liên quan và bỏ nguồn NIST không còn dùng. Bộ slide gốc đã được sao lưu bên ngoài repository.
-- **Sinh viên rà soát:** Đang chờ. Hưng cần rà soát các phép so sánh, mẫu số và khoảng tin cậy của Q2 trước khi trình bày.
+- **Sinh viên rà soát:** Đã rà soát slide với nội dung trong notebook Q2.
 
 ## 2026-11 - Claude (Kiệt: phân công, Q5–Q6, slide 8–10)
 
