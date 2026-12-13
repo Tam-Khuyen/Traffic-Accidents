@@ -45,6 +45,6 @@
 ## 2026-12-13 - Codex (rà soát một phần Q3)
 
 
-- **Yêu cầu:** Rà soát Q3, sửa một số chỗ để lời dẫn tiếng Anh dễ trình bày và cập nhật nhật ký LLM.
-- **Hỗ trợ của AI:** Codex đề xuất cách đọc kết quả Q3, biên tập phần mô tả phép ghép và phần diễn giải có sẵn, đồng thời chỉnh biểu đồ để hiện thêm ước lượng dùng trọng số theo tổng số vụ. Giữ nguyên phép tính và dữ liệu phân tích.
+- **Yêu cầu:** Rà soát Q3, sửa lại phần trình bày và cập nhật nhật ký LLM.
+- **Hỗ trợ của AI:** Codex đề xuất cách trình bày Q3, biên tập phần mô tả phép ghép và phần diễn giải có sẵn, đồng thời chỉnh biểu đồ để hiện thêm ước lượng dùng trọng số theo tổng số vụ. Giữ nguyên phép tính và dữ liệu phân tích.
 - **Sinh viên rà soát:** Hải đọc lại, tự kiểm tra các thay đổi và ghi cách đã sử dụng hoặc điều chỉnh góp ý.
