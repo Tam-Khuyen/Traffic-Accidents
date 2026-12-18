@@ -62,6 +62,14 @@ git clone https://github.com/Tam-Khuyen/Traffic-Accidents.git
 cd Traffic-Accidents
 ```
 
+### Chuẩn bị dữ liệu
+
+Nếu chưa có `data/traffic_accidents.zip` hoặc `data/raw/traffic_accidents.csv`, [tải file ZIP](https://raw.githubusercontent.com/Tam-Khuyen/Traffic-Accidents/5053b588b22d8cd851072c64c39ac073e1a8397f/data/traffic_accidents.zip) và lưu đúng tên `traffic_accidents.zip` trong thư mục `data/`. Bản nộp lưu cùng đường dẫn tải trong [data/traffic_accidents_data.txt](data/traffic_accidents_data.txt).
+
+Nếu tải từ [Kaggle](https://www.kaggle.com/datasets/oktayrdeki/traffic-accidents), chọn bản 1 và đặt CSV gốc tại `data/raw/traffic_accidents.csv`. Dữ liệu NOAA cho Q3 có sẵn trong `data/reference/`.
+
+### Cài môi trường và chạy notebook
+
 Từ terminal có Conda, chạy các lệnh sau trong thư mục repo.
 
 ```bash
@@ -69,8 +77,6 @@ conda env create -f environment.yml
 conda activate p4ds
 jupyter lab
 ```
-
-Repo dùng bản ZIP `data/traffic_accidents.zip`. Nếu ZIP thiếu, lấy bản 1 từ trang Kaggle đã dẫn và đặt đúng tên, hoặc đặt CSV gốc tại `data/raw/traffic_accidents.csv`. File NOAA nhỏ nằm trong `data/reference/` để Q3 có thể chạy với dữ liệu địa phương.
 
 Trong Jupyter, chọn kernel của môi trường `p4ds` và chạy **Run All** theo thứ tự:
 

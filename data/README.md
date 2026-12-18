@@ -20,6 +20,8 @@
 
 ## Cách đọc dữ liệu
 
+Nếu chưa có ZIP hoặc CSV gốc, mở [traffic_accidents_data.txt](traffic_accidents_data.txt) để tải ZIP và lưu tại `data/traffic_accidents.zip` tính từ thư mục gốc của repo. Nếu đã có CSV gốc tại `data/raw/traffic_accidents.csv`, notebook 01 sẽ dùng file đó.
+
 Khi chạy [notebook 01](../notebooks/01_collection_exploration.ipynb), ZIP được giải nén vào `data/raw/` nếu chưa có CSV. Notebook tạo dữ liệu sạch trong `data/processed/`. Q3 sử dụng thêm [dữ liệu thời tiết trạm O’Hare của NOAA](reference/ohare_ghcn_daily_2018_2024.csv).
 
 File CSV gốc nặng 51 MB, vượt giới hạn 25 MB khi tải lên GitHub qua web, nên được nén thành `.zip`. Pandas đọc thẳng file zip, không cần giải nén:
